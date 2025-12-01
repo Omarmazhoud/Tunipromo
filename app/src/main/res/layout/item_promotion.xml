@@ -34,7 +34,20 @@
                 android:padding="8dp"
                 app:tint="@color/white"
                 android:visibility="gone" />
-                <!-- Visibilité par défaut 'gone', activé seulement pour le créateur -->
+            
+            <ImageButton
+                android:id="@+id/favoriteButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="8dp"
+                android:background="@drawable/circle_background"
+                android:src="@android:drawable/star_off"
+                android:padding="8dp"
+                app:tint="#FFC107"
+                android:visibility="gone" /> 
+                <!-- Visible seulement pour les users -->
+
         </FrameLayout>
 
         <LinearLayout
